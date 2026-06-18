@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("C#Lecture8")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2bc2c12ee92b076be0ad1f5b2eef96311578c34a")]
 [assembly: System.Reflection.AssemblyProductAttribute("C#Lecture8")]
 [assembly: System.Reflection.AssemblyTitleAttribute("C#Lecture8")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
